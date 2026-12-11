@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/render.js": {
+      "includeFiles": "assets/**/*"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/scene/:bg/:chars",
+      "destination": "/api/render?bg=:bg&chars=:chars"
+    }
+  ]
+}
